@@ -43,8 +43,9 @@ The compiled .ofx file must be located at TokuColorLab.ofx.bundle\Contents\Win64
 ## License & Third-Party Notices
 ### License
 TokuColorLab is licensed under the GNU General Public License v3.0 (GPL v3).
-[LICENSE](LICENSE)
+See [LICENSE](LICENSE) for more information.
 ### Third-Party Notices
 * OpenFX effects API: Licensed under the BSD 3-Clause License (Academy Software Foundation / The Foundry).
 * Okhsl & Okhsv Color Space + sRGB Gamut Intersection Math: Created by Björn Ottosson (https://bottosson.github.io), available under the MIT License.
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
+
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for more information.
